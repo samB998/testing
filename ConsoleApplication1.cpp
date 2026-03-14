@@ -5,7 +5,7 @@
 
 int main()
 {
-    std::cout << "Bye World!\n";
+    std::cout << "abc!\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
