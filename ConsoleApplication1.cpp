@@ -5,11 +5,7 @@
 
 int main()
 {
-<<<<<<< HEAD
-    std::cout << "Bye Wosrld!\n";
-=======
-    std::cout << "abc!\n";
->>>>>>> test
+    std::cout << "Bye Wosrld!asd\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
